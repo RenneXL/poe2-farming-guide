@@ -30,9 +30,9 @@
 | 🔴 深渊通货 | **深渊碑牌** | 渎神货币掉率 · 怪物效用 · 物品稀有度 · 无尽深渊概率 | [<kbd>立即搜索 ↗</kbd>][abyss] |
 | 🔴 深渊通货 | **辐照碑牌｜稀有怪物向** | 怪物稀有度 · 稀有怪物数量 · 基础属性 **≥ 10** | [<kbd>立即搜索 ↗</kbd>][irradiated-rarity] |
 | 🔴 深渊通货 | **辐照碑牌｜效用／稀有度向** | 怪物效用 · 物品稀有度 | [<kbd>立即搜索 ↗</kbd>][irradiated-utility] |
-| 🟣 过路图 | **传奇祭祀碑牌：信仰的自由**（共同必备） | 额外重骰恩惠次数 × 2 | 单独购买传奇碑牌 |
+| 🟣 过路图 | **传奇祭祀碑牌：信仰的自由**（共同必备） | 额外重骰恩惠次数 × 2 | [<kbd>购买传奇碑牌 ↗</kbd>][freedom-of-faith] |
 | 🟣 过路图 | **普通祭祀碑牌** | 预兆几率 · 贡品提高 × 2 | [<kbd>立即搜索 ↗</kbd>][ritual] |
-| 🏛️ 净化区域七王 | **传奇祭祀碑牌：信仰的自由**（共同必备） | 额外重骰恩惠次数 × 2 | 单独购买传奇碑牌 |
+| 🏛️ 净化区域七王 | **传奇祭祀碑牌：信仰的自由**（共同必备） | 额外重骰恩惠次数 × 2 | [<kbd>购买传奇碑牌 ↗</kbd>][freedom-of-faith] |
 | 🏛️ 净化区域七王 | **祭坛重置碑牌** | 祭坛重置相关词缀 · 基础属性 **≥ 10** | [<kbd>立即搜索 ↗</kbd>][altar-reset] |
 
 ---
@@ -97,7 +97,10 @@
 ## ✨ 两套祭祀玩法共同必备
 
 > [!IMPORTANT]
-> **「信仰的自由」（Freedom of Faith）是传奇祭祀碑牌，两套祭祀玩法都必须配置。** 它不是普通祭祀碑牌词缀，也不能用下面的普通碑牌搜索链接代替；请另外购买并放入地图装置。
+> **[「信仰的自由」（Freedom of Faith）][freedom-of-faith] 是传奇祭祀碑牌，两套祭祀玩法都必须配置。**
+> 它不是普通祭祀碑牌词缀，也不能用下面的普通碑牌搜索链接代替；请另外购买并放入地图装置。
+>
+> [<kbd>购买传奇祭祀碑牌 ↗</kbd>][freedom-of-faith]
 
 | 传奇碑牌效果 | 说明 |
 |:--|:--|
@@ -116,7 +119,9 @@
 
 **用途：** 用于过路图的祭祀玩法。此方案不是净化区域七王祭坛配置。
 
-**必备传奇碑牌：**「信仰的自由」（Freedom of Faith）。
+**必备传奇碑牌：**[「信仰的自由」（Freedom of Faith）][freedom-of-faith]。
+
+[<kbd>购买传奇祭祀碑牌 ↗</kbd>][freedom-of-faith]
 
 普通祭祀碑牌按以下方向筛选：
 
@@ -141,7 +146,9 @@
 
 **用途：** 用于净化区域的七王祭坛玩法。此方案与过路图祭祀碑牌用途不同，不能将两者当作同一套配置。
 
-**必备传奇碑牌：**「信仰的自由」（Freedom of Faith）。
+**必备传奇碑牌：**[「信仰的自由」（Freedom of Faith）][freedom-of-faith]。
+
+[<kbd>购买传奇祭祀碑牌 ↗</kbd>][freedom-of-faith]
 
 另外搭配以下七王专用普通碑牌筛选方向：
 
@@ -188,8 +195,6 @@
 [irradiated-utility]: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACn2PyQrCMBRFf0XuOsjrkA75A_fupEhsIgTSgeRVlJJ_lyqCC3F9zrlwV0TWvESoFdPMbhqhEG2_BH3xFkmAH7OFwiEEbZxma3bHDTHEK41Qp_Uj6dFA4Oo82_AGzkDB3mfvesf7LTjnBVVEeVO3SOK3QZWURHnWInWb83_eDd9xSWXWyKKWFQRu2i92-za4ESqjlLrUpSeoMM5L9QAAAA
 [ritual]: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACp2OywrDIBRE_2XWUnwkxvgrJRSbWLhgHlRTWsR_L2bVTTZdnzkzkxGTS3uEzVi3ROsCi-jH_enuwaOwg0fYa0b6bB4WbpnA8KCQ_LOCobC_WAZNsKB5CzRSutShmxJacy6V4WB4ubD7-mymBVbwUtsOyb9_Jal4lUzX4yTRiEbqVhklzxKi7Tupte5OK6ToTauE4ShDGcoXQy3fizoBAAA
 [altar-reset]: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_3166002380%22%2C%22value%22%3A%7B%22min%22%3A10.0%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_120737942%22%2C%22disabled%22%3Afalse%7D%5D%2C%22disabled%22%3Afalse%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22disabled%22%3Afalse%2C%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22map.tablet%22%2C%22disabled%22%3Afalse%7D%7D%7D%2C%22misc_filters%22%3A%7B%22disabled%22%3Afalse%2C%22filters%22%3A%7B%22identified%22%3A%7B%22option%22%3A%22true%22%2C%22disabled%22%3Afalse%7D%2C%22corrupted%22%3A%7B%22option%22%3A%22false%2C%22disabled%22%3Afalse%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%2C%22item_type_disabled%22%3Afalse%7D
-
-
----
+[freedom-of-faith]: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnVQS2rDMBS8ipm1KLJihaAD5AClu2LCq60QgT5Gn5IidPeiQFpv8lbDmw_DVKRMuSSoirBlEzwUkl5KpC-r0Rg8OQ2Fc9R6DW4I1-FMJt_AkH-2zrybXMgOH92QwR6BCeqzPgXkVzBcjc06dmJu7CVXYVYoGLdZs5j81sMuh_F45FwcThwM32SL7nWd8VCy9bCHR9_3nlGIkxBCCokXCiE5H-U0ThPa3OZdi4ocadWX3WMHt2iW_wK-WMvg6P6EfysuNwoJrd8voOq3vmYBAAA
 
 <sub>传奇「信仰的自由」效果依据 PoE2DB：加入祭祀神坛（10 次使用）、恩惠重骰次数翻倍、恩惠贡礼消耗提高 10%–15%。</sub>
